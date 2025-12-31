@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模块6: 支付系统对接 - VibeCoding免费课程</title>
+    <meta name="description" content="掌握支付系统的集成，为商业应用提供支付功能，学习主流支付平台的对接方法。">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>VibeCoding</h1>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="free-course.html">免费课程</a>
+                <a href="index.html#about">付费课程</a>
+                <a href="index.html#author">导师介绍</a>
+                <a href="index.html#contact">联系我们</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="mobile-nav-overlay"></div>
+    </header>
+
+    <!-- 模块标题 -->
+    <section class="module-hero">
+        <div class="container">
+            <div class="module-breadcrumb">
+                <a href="free-course.html">免费课程</a> > 模块6: 支付系统对接
+            </div>
+            <h1 class="module-title">
+                <span class="module-icon">💳</span>
+                模块6: 支付系统对接
+            </h1>
+            <p class="module-description">
+                掌握支付系统的集成，为商业应用提供支付功能。
+                学习主流支付平台的对接方法，从支付流程到安全处理。
+            </p>
+            <div class="module-meta-info">
+                <div class="meta-item">
+                    <span class="meta-label">预计学习时间:</span>
+                    <span class="meta-value">8小时</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">难度等级:</span>
+                    <span class="meta-value difficulty-advanced">中高级</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">先修知识:</span>
+                    <span class="meta-value">数据库操作 + 后端开发基础</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程内容 -->
+    <section class="course-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- 左侧目录 -->
+                <div class="content-sidebar">
+                    <div class="sidebar-sticky">
+                        <h3>课程目录</h3>
+                        <nav class="lesson-nav">
+                            <a href="#lesson-1" class="lesson-link active">6.1 支付流程设计</a>
+                            <a href="#lesson-2" class="lesson-link">6.2 支付宝集成</a>
+                            <a href="#lesson-3" class="lesson-link">6.3 微信支付</a>
+                            <a href="#lesson-4" class="lesson-link">6.4 Stripe支付</a>
+                            <a href="#lesson-5" class="lesson-link">6.5 安全处理</a>
+                            <a href="#lesson-6" class="lesson-link">6.6 订单管理</a>
+                            <a href="#practice" class="lesson-link">6.7 完整支付系统</a>
+                        </nav>
+                        <div class="progress-section">
+                            <h4>学习进度</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <p class="progress-text">0 / 7 课时完成</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧内容 -->
+                <div class="content-main">
+                    <!-- 课时1 -->
+                    <div id="lesson-1" class="lesson-section">
+                        <h2>6.1 支付流程设计</h2>
+                        <div class="lesson-content">
+                            <h3>支付流程概述</h3>
+                            <p>一个完整的支付流程包含多个环节，每个环节都需要仔细处理。</p>
+
+                            <div class="payment-flow">
+                                <div class="flow-diagram">
+                                    <div class="flow-step">
+                                        <div class="step-number">1</div>
+                                        <div class="step-title">创建订单</div>
+                                        <p>用户选择商品，系统生成订单</p>
+                                    </div>
+                                    <div class="flow-arrow">→</div>
+                                    <div class="flow-step">
+                                        <div class="step-number">2</div>
+                                        <div class="step-title">选择支付方式</div>
+                                        <p>用户选择支付渠道</p>
+                                    </div>
+                                    <div class="flow-arrow">→</div>
+                                    <div class="flow-step">
+                                        <div class="step-number">3</div>
+                                        <div class="step-title">调用支付接口</div>
+                                        <p>跳转到支付页面或显示二维码</p>
+                                    </div>
+                                    <div class="flow-arrow">→</div>
+                                    <div class="flow-step">
+                                        <div class="step-number">4</div>
+                                        <div class="step-title">用户支付</div>
+                                        <p>用户完成支付操作</p>
+                                    </div>
+                                    <div class="flow-arrow">→</div>
+                                    <div class="flow-step">
+                                        <div class="step-number">5</div>
+                                        <div class="step-title">支付回调</div>
+                                        <p>支付平台通知支付结果</p>
+                                    </div>
+                                    <div class="flow-arrow">→</div>
+                                    <div class="flow-step">
+                                        <div class="step-number">6</div>
+                                        <div class="step-title">订单更新</div>
+                                        <p>更新订单状态，发放商品</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h4>订单表设计</h4>
+                            <div class="code-block">
+                                <pre><code>-- 订单表结构
+CREATE TABLE orders (
+    id VARCHAR(50) PRIMARY KEY,
+    user_id INT NOT NULL,
+    amount DECIMAL(10,2) NOT NULL,
+    currency VARCHAR(3) DEFAULT 'CNY',
+    status ENUM('pending', 'paid', 'cancelled', 'refunded') DEFAULT 'pending',
+    payment_method VARCHAR(20),
+    payment_id VARCHAR(100), -- 第三方支付平台的交易号
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    paid_at TIMESTAMP NULL,
+    description TEXT,
+    FOREIGN KEY (user_id) REFERENCES users(id)
+);
+
+-- 订单项表
+CREATE TABLE order_items (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    order_id VARCHAR(50) NOT NULL,
+    product_id INT NOT NULL,
+    product_name VARCHAR(100) NOT NULL,
+    quantity INT NOT NULL,
+    price DECIMAL(10,2) NOT NULL,
+    FOREIGN KEY (order_id) REFERENCES orders(id)
+);</code></pre>
+                            </div>
+
+                            <h4>状态机设计</h4>
+                            <p>订单状态需要遵循严格的状态转换规则。</p>
+                            <div class="state-machine">
+                                <div class="state-transitions">
+                                    <div class="state">待支付 (pending)</div>
+                                    <div class="arrow">→</div>
+                                    <div class="state">已支付 (paid)</div>
+                                    <div class="arrow">→</div>
+                                    <div class="state">已退款 (refunded)</div>
+                                </div>
+                                <div class="state-transitions">
+                                    <div class="state">待支付 (pending)</div>
+                                    <div class="arrow">→</div>
+                                    <div class="state">已取消 (cancelled)</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时2 -->
+                    <div id="lesson-2" class="lesson-section">
+                        <h2>6.2 支付宝集成</h2>
+                        <div class="lesson-content">
+                            <h3>支付宝开放平台</h3>
+                            <p>支付宝提供了完整的支付解决方案，支持网页支付、手机网站支付等。</p>
+
+                            <h4>准备工作</h4>
+                            <ol>
+                                <li>注册支付宝开放平台账号</li>
+                                <li>创建应用并获取AppID</li>
+                                <li>配置应用公钥和私钥</li>
+                                <li>设置支付回调地址</li>
+                            </ol>
+
+                            <h4>Node.js集成示例</h4>
+                            <div class="code-block">
+                                <pre><code>const AlipaySdk = require('alipay-sdk').default;
+
+const alipaySdk = new AlipaySdk({
+  appId: 'your_app_id',
+  privateKey: fs.readFileSync('./private-key.pem', 'ascii'),
+  alipayPublicKey: fs.readFileSync('./alipay-public-key.pem', 'ascii'),
+});
+
+// 创建支付订单
+app.post('/api/payment/alipay/create', async (req, res) => {
+  try {
+    const { orderId, amount, subject } = req.body;
+
+    const result = await alipaySdk.exec('alipay.trade.page.pay', {
+      bizContent: {
+        out_trade_no: orderId,
+        total_amount: amount,
+        subject: subject,
+        product_code: 'FAST_INSTANT_TRADE_PAY'
+      }
+    });
+
+    res.json({ payUrl: result });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
+
+// 支付回调处理
+app.post('/api/payment/alipay/callback', (req, res) => {
+  // 验证签名
+  const isValid = alipaySdk.checkNotifySign(req.body);
+
+  if (isValid) {
+    const { out_trade_no, trade_status, total_amount } = req.body;
+
+    if (trade_status === 'TRADE_SUCCESS') {
+      // 更新订单状态
+      updateOrderStatus(out_trade_no, 'paid');
+    }
+
+    res.send('success');
+  } else {
+    res.send('fail');
+  }
+});</code></pre>
+                            </div>
+
+                            <h4>Python集成示例</h4>
+                            <div class="code-block">
+                                <pre><code>from alipay import AliPay
+
+# 初始化支付宝SDK
+alipay = AliPay(
+    appid="your_app_id",
+    app_private_key_string=app_private_key,
+    alipay_public_key_string=alipay_public_key,
+    sign_type="RSA2"
+)
+
+# 创建支付订单
+def create_payment(order_id, amount, subject):
+    order_string = alipay.api_alipay_trade_page_pay(
+        out_trade_no=order_id,
+        total_amount=str(amount),
+        subject=subject,
+        return_url="http://localhost:8000/payment/success",
+        notify_url="http://your-server.com/api/payment/alipay/notify"
+    )
+    return f"https://openapi.alipay.com/gateway.do?{order_string}"
+
+# 处理支付回调
+@app.route('/api/payment/alipay/notify', methods=['POST'])
+def alipay_notify():
+    data = request.form.to_dict()
+
+    # 验证签名
+    signature = data.pop('sign')
+    is_valid = alipay.verify(data, signature)
+
+    if is_valid and data['trade_status'] == 'TRADE_SUCCESS':
+        # 更新订单状态
+        update_order_status(data['out_trade_no'], 'paid')
+        return 'success'
+
+    return 'fail'</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时3 -->
+                    <div id="lesson-3" class="lesson-section">
+                        <h2>6.3 微信支付</h2>
+                        <div class="lesson-content">
+                            <h3>微信支付集成</h3>
+                            <p>微信支付是中国最流行的移动支付方式。</p>
+
+                            <h4>微信支付类型</h4>
+                            <div class="wxpay-types">
+                                <div class="pay-type">
+                                    <h5>JSAPI支付</h5>
+                                    <p>在微信浏览器中调起支付</p>
+                                </div>
+                                <div class="pay-type">
+                                    <h5>NATIVE支付</h5>
+                                    <p>生成支付二维码</p>
+                                </div>
+                                <div class="pay-type">
+                                    <h5>APP支付</h5>
+                                    <p>在APP中调起微信支付</p>
+                                </div>
+                                <div class="pay-type">
+                                    <h5>H5支付</h5>
+                                    <p>在手机浏览器中支付</p>
+                                </div>
+                            </div>
+
+                            <h4>NODE.JS微信支付集成</h4>
+                            <div class="code-block">
+                                <pre><code>const WechatPay = require('wechatpay-nodejs');
+
+const wechatPay = new WechatPay({
+  appid: 'your_app_id',
+  mchid: 'your_merchant_id',
+  privateKey: fs.readFileSync('./apiclient_key.pem'),
+  cert: fs.readFileSync('./apiclient_cert.pem'),
+});
+
+// 创建Native支付订单
+app.post('/api/payment/wechat/native', async (req, res) => {
+  try {
+    const { orderId, amount, description } = req.body;
+
+    const result = await wechatPay.transactions_native({
+      out_trade_no: orderId,
+      amount: {
+        total: amount * 100, // 转换为分
+        currency: 'CNY'
+      },
+      description: description,
+      notify_url: 'https://your-server.com/api/payment/wechat/notify'
+    });
+
+    res.json({
+      code_url: result.code_url, // 生成二维码
+      orderId: orderId
+    });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
+
+// 支付回调处理
+app.post('/api/payment/wechat/notify', async (req, res) => {
+  try {
+    const { resource } = req.body;
+    const { ciphertext, nonce, associated_data } = resource;
+
+    // 解密回调数据
+    const decryptedData = wechatPay.decipher_gcm(
+      ciphertext,
+      nonce,
+      associated_data
+    );
+
+    if (decryptedData.trade_state === 'SUCCESS') {
+      // 更新订单状态
+      await updateOrderStatus(decryptedData.out_trade_no, 'paid');
+    }
+
+    res.json({ code: 'SUCCESS' });
+  } catch (error) {
+    res.json({ code: 'FAIL' });
+  }
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时4 -->
+                    <div id="lesson-4" class="lesson-section">
+                        <h2>6.4 Stripe支付</h2>
+                        <div class="lesson-content">
+                            <h3>Stripe国际支付</h3>
+                            <p>Stripe是全球领先的支付处理平台，支持多种支付方式。</p>
+
+                            <h4>Stripe集成准备</h4>
+                            <ol>
+                                <li>注册Stripe账号</li>
+                                <li>获取API密钥（Publishable Key和Secret Key）</li>
+                                <li>配置Webhook端点</li>
+                                <li>设置支付页面</li>
+                            </ol>
+
+                            <h4>前端集成 (Stripe Elements)</h4>
+                            <div class="code-block">
+                                <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;script src="https://js.stripe.com/v3/"&gt;&lt;/script&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;form id="payment-form"&gt;
+    &lt;div id="card-element"&gt;&lt;/div&gt;
+    &lt;button type="submit"&gt;支付&lt;/button&gt;
+  &lt;/form&gt;
+
+  &lt;script&gt;
+    const stripe = Stripe('pk_test_...'); // 公钥
+    const elements = stripe.elements();
+
+    const cardElement = elements.create('card');
+    cardElement.mount('#card-element');
+
+    const form = document.getElementById('payment-form');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const { error, paymentMethod } = await stripe.createPaymentMethod({
+        type: 'card',
+        card: cardElement,
+      });
+
+      if (!error) {
+        // 发送paymentMethod.id到后端
+        const response = await fetch('/api/payment/stripe/create', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            paymentMethodId: paymentMethod.id,
+            amount: 1000, // 金额（分）
+            currency: 'usd'
+          })
+        });
+
+        const result = await response.json();
+        // 处理支付结果
+      }
+    });
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                            </div>
+
+                            <h4>后端集成 (Node.js)</h4>
+                            <div class="code-block">
+                                <pre><code>const stripe = require('stripe')('sk_test_...'); // 私钥
+
+// 创建支付意向
+app.post('/api/payment/stripe/create', async (req, res) => {
+  try {
+    const { paymentMethodId, amount, currency = 'usd' } = req.body;
+
+    const paymentIntent = await stripe.paymentIntents.create({
+      amount: amount,
+      currency: currency,
+      payment_method: paymentMethodId,
+      confirm: true,
+      automatic_payment_methods: {
+        enabled: true,
+        allow_redirects: 'never'
+      }
+    });
+
+    res.json({
+      clientSecret: paymentIntent.client_secret,
+      status: paymentIntent.status
+    });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
+
+// Webhook处理
+app.post('/api/payment/stripe/webhook', (req, res) => {
+  const sig = req.headers['stripe-signature'];
+  let event;
+
+  try {
+    event = stripe.webhooks.constructEvent(req.body, sig, 'whsec_...');
+  } catch (err) {
+    return res.status(400).send(`Webhook Error: ${err.message}`);
+  }
+
+  if (event.type === 'payment_intent.succeeded') {
+    const paymentIntent = event.data.object;
+    // 更新订单状态
+    updateOrderStatus(paymentIntent.metadata.orderId, 'paid');
+  }
+
+  res.json({ received: true });
+});</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时5 -->
+                    <div id="lesson-5" class="lesson-section">
+                        <h2>6.5 安全处理</h2>
+                        <div class="lesson-content">
+                            <h3>支付安全原则</h3>
+                            <p>支付系统安全至关重要，需要多层防护。</p>
+
+                            <h4>数据传输安全</h4>
+                            <ul>
+                                <li><strong>HTTPS协议:</strong> 确保所有支付相关请求使用HTTPS</li>
+                                <li><strong>证书验证:</strong> 验证支付平台的证书有效性</li>
+                                <li><strong>数据加密:</strong> 敏感数据在传输前加密</li>
+                            </ul>
+
+                            <h4>签名验证</h4>
+                            <div class="code-block">
+                                <pre><code>// Node.js 支付宝签名验证
+const crypto = require('crypto');
+
+function verifyAlipaySign(params, sign, publicKey) {
+  // 移除sign参数
+  const filteredParams = Object.keys(params)
+    .filter(key => key !== 'sign' && key !== 'sign_type')
+    .sort()
+    .map(key => `${key}=${params[key]}`)
+    .join('&');
+
+  const verifier = crypto.createVerify('RSA-SHA256');
+  verifier.update(filteredParams, 'utf8');
+
+  return verifier.verify(publicKey, sign, 'base64');
+}
+
+// 使用示例
+const isValid = verifyAlipaySign(req.body, req.body.sign, alipayPublicKey);
+if (!isValid) {
+  return res.status(400).send('签名验证失败');
+}</code></pre>
+                            </div>
+
+                            <h4>防止常见攻击</h4>
+                            <div class="security-measures">
+                                <div class="measure">
+                                    <h5>SQL注入防护</h5>
+                                    <p>使用参数化查询，防止SQL注入攻击</p>
+                                    <div class="code-block">
+                                        <pre><code>// 不安全的写法
+const query = `SELECT * FROM orders WHERE id = ${orderId}`;
+
+// 安全的写法
+const query = 'SELECT * FROM orders WHERE id = ?';
+connection.execute(query, [orderId]);</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="measure">
+                                    <h5>XSS防护</h5>
+                                    <p>对用户输入进行转义和验证</p>
+                                    <div class="code-block">
+                                        <pre><code>// 前端转义
+const escapeHtml = (text) => {
+  const div = document.createElement('div');
+  div.textContent = text;
+  return div.innerHTML;
+};
+
+// 后端验证
+const validateAmount = (amount) => {
+  const num = parseFloat(amount);
+  if (isNaN(num) || num <= 0 || num > 10000) {
+    throw new Error('无效的支付金额');
+  }
+  return num;
+};</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="measure">
+                                    <h5>CSRF防护</h5>
+                                    <p>使用CSRF令牌验证请求合法性</p>
+                                </div>
+                            </div>
+
+                            <h4>环境变量管理</h4>
+                            <div class="code-block">
+                                <pre><code># .env 文件
+STRIPE_SECRET_KEY=sk_test_...
+ALIPAY_APP_ID=your_app_id
+WECHAT_APP_ID=your_app_id
+
+# Node.js 中使用
+require('dotenv').config();
+
+const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
+
+// 不要将密钥硬编码在代码中
+// const stripe = require('stripe')('sk_test_...'); // ❌ 错误</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时6 -->
+                    <div id="lesson-6" class="lesson-section">
+                        <h2>6.6 订单管理</h2>
+                        <div class="lesson-content">
+                            <h3>订单管理系统</h3>
+                            <p>完整的订单管理包括订单创建、状态跟踪、退款处理等。</p>
+
+                            <h4>订单服务类</h4>
+                            <div class="code-block">
+                                <pre><code>class OrderService {
+  constructor(db) {
+    this.db = db;
+  }
+
+  // 创建订单
+  async createOrder(userId, items, paymentMethod) {
+    const orderId = generateOrderId();
+    const totalAmount = calculateTotal(items);
+
+    const order = {
+      id: orderId,
+      user_id: userId,
+      amount: totalAmount,
+      status: 'pending',
+      payment_method: paymentMethod,
+      items: items
+    };
+
+    await this.db.orders.insert(order);
+    return order;
+  }
+
+  // 更新订单状态
+  async updateOrderStatus(orderId, status, paymentId = null) {
+    const updateData = {
+      status: status,
+      updated_at: new Date()
+    };
+
+    if (paymentId) {
+      updateData.payment_id = paymentId;
+    }
+
+    if (status === 'paid') {
+      updateData.paid_at = new Date();
+    }
+
+    await this.db.orders.update({ id: orderId }, updateData);
+  }
+
+  // 处理退款
+  async processRefund(orderId, amount, reason) {
+    const order = await this.db.orders.findOne({ id: orderId });
+
+    if (order.status !== 'paid') {
+      throw new Error('只能退款已支付的订单');
+    }
+
+    // 调用支付平台退款API
+    const refundResult = await this.paymentGateway.refund(
+      order.payment_id,
+      amount
+    );
+
+    if (refundResult.success) {
+      await this.updateOrderStatus(orderId, 'refunded');
+      await this.db.refunds.insert({
+        order_id: orderId,
+        amount: amount,
+        reason: reason,
+        created_at: new Date()
+      });
+    }
+
+    return refundResult;
+  }
+}</code></pre>
+                            </div>
+
+                            <h4>订单状态监听</h4>
+                            <div class="code-block">
+                                <pre><code>// 订单过期检查
+setInterval(async () => {
+  const expiredOrders = await db.orders.find({
+    status: 'pending',
+    created_at: {
+      $lt: new Date(Date.now() - 30 * 60 * 1000) // 30分钟前
+    }
+  });
+
+  for (const order of expiredOrders) {
+    await orderService.updateOrderStatus(order.id, 'cancelled');
+
+    // 释放库存
+    await inventoryService.releaseStock(order.items);
+  }
+}, 5 * 60 * 1000); // 每5分钟检查一次</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 完整支付系统 -->
+                    <div id="practice" class="lesson-section">
+                        <h2>6.7 完整支付系统实践</h2>
+                        <div class="lesson-content">
+                            <h3>项目架构设计</h3>
+
+                            <div class="system-architecture">
+                                <div class="architecture-layer">
+                                    <h4>前端层</h4>
+                                    <ul>
+                                        <li>商品展示页面</li>
+                                        <li>购物车功能</li>
+                                        <li>支付表单</li>
+                                        <li>订单状态页面</li>
+                                    </ul>
+                                </div>
+
+                                <div class="architecture-layer">
+                                    <h4>后端API层</h4>
+                                    <ul>
+                                        <li>订单管理API</li>
+                                        <li>支付集成API</li>
+                                        <li>Webhook处理</li>
+                                        <li>用户认证</li>
+                                    </ul>
+                                </div>
+
+                                <div class="architecture-layer">
+                                    <h4>数据层</h4>
+                                    <ul>
+                                        <li>订单数据存储</li>
+                                        <li>支付记录</li>
+                                        <li>用户数据</li>
+                                        <li>商品信息</li>
+                                    </ul>
+                                </div>
+
+                                <div class="architecture-layer">
+                                    <h4>第三方服务</h4>
+                                    <ul>
+                                        <li>支付宝/微信支付</li>
+                                        <li>Stripe/PayPal</li>
+                                        <li>银行接口</li>
+                                        <li>支付风控</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <h4>核心代码结构</h4>
+                            <div class="code-block">
+                                <pre><code>payment-system/
+├── src/
+│   ├── controllers/
+│   │   ├── orderController.js
+│   │   ├── paymentController.js
+│   │   └── webhookController.js
+│   ├── models/
+│   │   ├── Order.js
+│   │   ├── Payment.js
+│   │   └── User.js
+│   ├── services/
+│   │   ├── payment/
+│   │   │   ├── alipay.js
+│   │   │   ├── wechat.js
+│   │   │   └── stripe.js
+│   │   ├── orderService.js
+│   │   └── notificationService.js
+│   ├── middleware/
+│   │   ├── auth.js
+│   │   └── validation.js
+│   └── routes/
+│       ├── orderRoutes.js
+│       └── paymentRoutes.js
+├── config/
+│   ├── database.js
+│   └── payment.js
+├── public/
+│   ├── js/
+│   └── css/
+└── test/
+    └── payment.test.js</code></pre>
+                            </div>
+
+                            <h4>部署和监控</h4>
+                            <div class="deployment-guide">
+                                <h5>生产环境配置</h5>
+                                <ul>
+                                    <li>使用环境变量管理敏感信息</li>
+                                    <li>配置HTTPS证书</li>
+                                    <li>设置防火墙和安全组</li>
+                                    <li>启用日志记录和监控</li>
+                                </ul>
+
+                                <h5>监控指标</h5>
+                                <ul>
+                                    <li>支付成功率</li>
+                                    <li>订单处理时间</li>
+                                    <li>错误率统计</li>
+                                    <li>用户支付行为分析</li>
+                                </ul>
+                            </div>
+
+                            <div class="best-practices">
+                                <h4>💡 支付系统最佳实践</h4>
+                                <ul>
+                                    <li><strong>幂等性设计:</strong> 确保重复请求不会造成重复支付</li>
+                                    <li><strong>事务处理:</strong> 使用数据库事务保证数据一致性</li>
+                                    <li><strong>异步处理:</strong> 支付回调和业务逻辑分离</li>
+                                    <li><strong>日志记录:</strong> 详细记录所有支付相关操作</li>
+                                    <li><strong>备份策略:</strong> 定期备份订单和支付数据</li>
+                                    <li><strong>合规要求:</strong> 遵守PCI DSS等支付安全标准</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 导航按钮 -->
+    <section class="lesson-navigation">
+        <div class="container">
+            <div class="nav-buttons">
+                <a href="ai-integration.html" class="btn btn-secondary">
+                    ← 上一模块: AI能力接入
+                </a>
+                <a href="project-deployment.html" class="btn btn-primary">
+                    下一模块: 项目部署 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 VibeCoding. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

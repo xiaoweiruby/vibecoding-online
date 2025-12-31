@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模块3: 常用软件安装 - VibeCoding免费课程</title>
+    <meta name="description" content="学习安装和配置开发过程中常用的软件工具，掌握开发环境的核心组件。">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>VibeCoding</h1>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="free-course.html">免费课程</a>
+                <a href="index.html#about">付费课程</a>
+                <a href="index.html#author">导师介绍</a>
+                <a href="index.html#contact">联系我们</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="mobile-nav-overlay"></div>
+    </header>
+
+    <!-- 模块标题 -->
+    <section class="module-hero">
+        <div class="container">
+            <div class="module-breadcrumb">
+                <a href="free-course.html">免费课程</a> > 模块3: 常用软件安装
+            </div>
+            <h1 class="module-title">
+                <span class="module-icon">📦</span>
+                模块3: 常用软件安装
+            </h1>
+            <p class="module-description">
+                学习安装和配置开发过程中常用的软件工具。
+                掌握开发环境的核心组件，从数据库到服务器软件的完整配置。
+            </p>
+            <div class="module-meta-info">
+                <div class="meta-item">
+                    <span class="meta-label">预计学习时间:</span>
+                    <span class="meta-value">3小时</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">难度等级:</span>
+                    <span class="meta-value difficulty-intermediate">基础</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">先修知识:</span>
+                    <span class="meta-value">模块2: 开发环境搭建</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程内容 -->
+    <section class="course-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- 左侧目录 -->
+                <div class="content-sidebar">
+                    <div class="sidebar-sticky">
+                        <h3>课程目录</h3>
+                        <nav class="lesson-nav">
+                            <a href="#lesson-1" class="lesson-link active">3.1 开发工具链</a>
+                            <a href="#lesson-2" class="lesson-link">3.2 数据库软件</a>
+                            <a href="#lesson-3" class="lesson-link">3.3 服务器软件</a>
+                            <a href="#lesson-4" class="lesson-link">3.4 API测试工具</a>
+                            <a href="#lesson-5" class="lesson-link">3.5 版本控制工具</a>
+                            <a href="#practice" class="lesson-link">3.6 实践配置</a>
+                        </nav>
+                        <div class="progress-section">
+                            <h4>学习进度</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <p class="progress-text">0 / 6 课时完成</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧内容 -->
+                <div class="content-main">
+                    <!-- 课时1 -->
+                    <div id="lesson-1" class="lesson-section">
+                        <h2>3.1 开发工具链</h2>
+                        <div class="lesson-content">
+                            <h3>Postman - API测试工具</h3>
+                            <p>Postman是API开发的必备工具，用于测试RESTful API和GraphQL接口。</p>
+
+                            <h4>安装Postman</h4>
+                            <div class="code-block">
+                                <pre><code># Ubuntu/Debian
+sudo snap install postman
+
+# 或者下载AppImage
+wget https://dl.pstmn.io/download/latest/linux64 -O postman.tar.gz
+tar -xzf postman.tar.gz
+./Postman/app/Postman</code></pre>
+                            </div>
+
+                            <h4>基本使用</h4>
+                            <ul>
+                                <li><strong>创建请求:</strong> GET、POST、PUT、DELETE等HTTP方法</li>
+                                <li><strong>环境变量:</strong> 管理不同环境的配置</li>
+                                <li><strong>Collections:</strong> 组织API请求的集合</li>
+                                <li><strong>Tests:</strong> 编写自动化测试脚本</li>
+                            </ul>
+
+                            <h3>Insomnia - 现代化API客户端</h3>
+                            <p>Insomnia是Postman的轻量级替代品，具有更现代的界面。</p>
+                            <div class="code-block">
+                                <pre><code># Ubuntu/Debian
+sudo snap install insomnia
+
+# Arch Linux
+yay -S insomnia
+
+# macOS
+brew install --cask insomnia</code></pre>
+                            </div>
+
+                            <h3>Visual Studio Code 插件</h3>
+                            <p>为VS Code安装开发必备的扩展，提升开发效率。</p>
+                            <div class="extensions-list">
+                                <div class="extension-item">
+                                    <strong>Prettier</strong> - 代码格式化
+                                </div>
+                                <div class="extension-item">
+                                    <strong>ESLint</strong> - JavaScript代码检查
+                                </div>
+                                <div class="extension-item">
+                                    <strong>Python</strong> - Python开发支持
+                                </div>
+                                <div class="extension-item">
+                                    <strong>Live Server</strong> - 本地开发服务器
+                                </div>
+                                <div class="extension-item">
+                                    <strong>GitLens</strong> - Git增强功能
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时2 -->
+                    <div id="lesson-2" class="lesson-section">
+                        <h2>3.2 数据库软件</h2>
+                        <div class="lesson-content">
+                            <h3>MySQL Community Server</h3>
+                            <p>MySQL是最流行的开源关系型数据库。</p>
+
+                            <h4>Ubuntu/Debian安装</h4>
+                            <div class="code-block">
+                                <pre><code># 更新包索引
+sudo apt update
+
+# 安装MySQL服务器
+sudo apt install mysql-server
+
+# 启动MySQL服务
+sudo systemctl start mysql
+sudo systemctl enable mysql
+
+# 运行安全安装脚本
+sudo mysql_secure_installation</code></pre>
+                            </div>
+
+                            <h4>验证安装</h4>
+                            <div class="code-block">
+                                <pre><code># 检查服务状态
+sudo systemctl status mysql
+
+# 连接到MySQL
+sudo mysql -u root -p
+
+# 显示版本信息
+SELECT VERSION();</code></pre>
+                            </div>
+
+                            <h3>PostgreSQL</h3>
+                            <p>PostgreSQL是功能强大的开源对象关系型数据库。</p>
+                            <div class="code-block">
+                                <pre><code># Ubuntu/Debian安装
+sudo apt install postgresql postgresql-contrib
+
+# 启动服务
+sudo systemctl start postgresql
+sudo systemctl enable postgresql
+
+# 切换到postgres用户
+sudo -u postgres psql
+
+# 创建新用户和数据库
+CREATE USER myuser WITH PASSWORD 'mypassword';
+CREATE DATABASE mydb OWNER myuser;</code></pre>
+                            </div>
+
+                            <h3>MongoDB</h3>
+                            <p>MongoDB是流行的NoSQL文档数据库。</p>
+                            <div class="code-block">
+                                <pre><code># 导入MongoDB公钥
+wget -qO - https://www.mongodb.org/static/pgp/server-6.0.asc | sudo apt-key add -
+
+# 添加MongoDB仓库
+echo "deb [ arch=amd64,arm64 ] https://repo.mongodb.org/apt/ubuntu jammy/mongodb-org/6.0 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-6.0.list
+
+# 更新包列表
+sudo apt update
+
+# 安装MongoDB
+sudo apt install -y mongodb-org
+
+# 启动MongoDB
+sudo systemctl start mongod
+sudo systemctl enable mongod</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时3 -->
+                    <div id="lesson-3" class="lesson-section">
+                        <h2>3.3 服务器软件</h2>
+                        <div class="lesson-content">
+                            <h3>Nginx Web服务器</h3>
+                            <p>Nginx是高性能的HTTP和反向代理服务器。</p>
+
+                            <h4>安装Nginx</h4>
+                            <div class="code-block">
+                                <pre><code># Ubuntu/Debian
+sudo apt update
+sudo apt install nginx
+
+# 启动Nginx
+sudo systemctl start nginx
+sudo systemctl enable nginx
+
+# 检查状态
+sudo systemctl status nginx</code></pre>
+                            </div>
+
+                            <h4>基本配置</h4>
+                            <div class="code-block">
+                                <pre><code># 默认配置文件位置
+/etc/nginx/nginx.conf
+/etc/nginx/sites-available/default
+/etc/nginx/sites-enabled/default
+
+# 创建新的站点配置
+sudo nano /etc/nginx/sites-available/myapp
+
+# 配置内容
+server {
+    listen 80;
+    server_name localhost;
+
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
+}
+
+# 启用配置
+sudo ln -s /etc/nginx/sites-available/myapp /etc/nginx/sites-enabled/
+
+# 测试配置
+sudo nginx -t
+
+# 重载配置
+sudo systemctl reload nginx</code></pre>
+                            </div>
+
+                            <h3>Apache HTTP Server</h3>
+                            <p>Apache是另一个流行的Web服务器。</p>
+                            <div class="code-block">
+                                <pre><code># 安装Apache
+sudo apt install apache2
+
+# 启动服务
+sudo systemctl start apache2
+sudo systemctl enable apache2
+
+# 防火墙配置
+sudo ufw allow 'Apache'
+
+# 默认网页位置
+/var/www/html/</code></pre>
+                            </div>
+
+                            <h3>Redis缓存服务器</h3>
+                            <p>Redis是高性能的键值存储数据库。</p>
+                            <div class="code-block">
+                                <pre><code># 安装Redis
+sudo apt install redis-server
+
+# 启动Redis
+sudo systemctl start redis-server
+sudo systemctl enable redis-server
+
+# 测试连接
+redis-cli
+ping  # 应该返回PONG</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时4 -->
+                    <div id="lesson-4" class="lesson-section">
+                        <h2>3.4 API测试工具</h2>
+                        <div class="lesson-content">
+                            <h3>cURL命令行工具</h3>
+                            <p>cURL是用于传输数据的命令行工具，支持各种协议。</p>
+
+                            <h4>基本用法</h4>
+                            <div class="code-block">
+                                <pre><code># GET请求
+curl https://api.github.com/users/octocat
+
+# POST请求
+curl -X POST https://httpbin.org/post \
+  -H "Content-Type: application/json" \
+  -d '{"key": "value"}'
+
+# 设置请求头
+curl -H "Authorization: Bearer token" \
+  -H "Content-Type: application/json" \
+  https://api.example.com/data
+
+# 保存响应到文件
+curl -o response.json https://api.example.com/data
+
+# 显示详细输出
+curl -v https://api.example.com/data</code></pre>
+                            </div>
+
+                            <h3>HTTPie - 用户友好的cURL替代品</h3>
+                            <div class="code-block">
+                                <pre><code># 安装HTTPie
+pip install httpie
+
+# 或使用包管理器
+sudo apt install httpie
+
+# 基本用法
+http GET https://api.github.com/users/octocat
+
+# POST请求
+http POST https://httpbin.org/post name=John age:=25
+
+# 设置请求头
+http GET https://api.example.com/data \
+  Authorization:"Bearer token"</code></pre>
+                            </div>
+
+                            <h3>Jest测试框架</h3>
+                            <p>Jest是JavaScript项目的测试框架。</p>
+                            <div class="code-block">
+                                <pre><code># 安装Jest
+npm install --save-dev jest
+
+# 在package.json中添加脚本
+{
+  "scripts": {
+    "test": "jest"
+  }
+}
+
+# 运行测试
+npm test
+
+# 监听模式运行
+npm run test -- --watch</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时5 -->
+                    <div id="lesson-5" class="lesson-section">
+                        <h2>3.5 版本控制工具</h2>
+                        <div class="lesson-content">
+                            <h3>Git配置和工具</h3>
+
+                            <h4>Git LFS (大文件存储)</h4>
+                            <p>Git LFS用于管理大型文件，如图片、视频等。</p>
+                            <div class="code-block">
+                                <pre><code># 安装Git LFS
+sudo apt install git-lfs
+
+# 初始化Git LFS
+git lfs install
+
+# 跟踪文件类型
+git lfs track "*.jpg"
+git lfs track "*.png"
+git lfs track "*.mp4"
+
+# 查看跟踪的文件
+git lfs ls-files</code></pre>
+                            </div>
+
+                            <h4>GitHub CLI</h4>
+                            <p>GitHub CLI允许通过命令行管理GitHub仓库。</p>
+                            <div class="code-block">
+                                <pre><code># 安装GitHub CLI
+sudo apt install gh
+
+# 认证
+gh auth login
+
+# 克隆仓库
+gh repo clone owner/repo
+
+# 创建Pull Request
+gh pr create --title "My PR" --body "Description"
+
+# 查看Issues
+gh issue list</code></pre>
+                            </div>
+
+                            <h4>Git Flow工作流工具</h4>
+                            <div class="code-block">
+                                <pre><code># 安装git-flow
+sudo apt install git-flow
+
+# 初始化git-flow
+git flow init
+
+# 创建功能分支
+git flow feature start my-feature
+
+# 完成功能分支
+git flow feature finish my-feature
+
+# 创建发布分支
+git flow release start 1.0.0</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 实践配置 -->
+                    <div id="practice" class="lesson-section">
+                        <h2>3.6 实践配置</h2>
+                        <div class="lesson-content">
+                            <h3>完整的开发环境配置</h3>
+                            <p>按照以下步骤配置完整的开发环境。</p>
+
+                            <div class="setup-workflow">
+                                <div class="workflow-step">
+                                    <h4>步骤1: 基础工具安装</h4>
+                                    <div class="code-block">
+                                        <pre><code># 更新系统
+sudo apt update && sudo apt upgrade -y
+
+# 安装基础工具
+sudo apt install -y curl wget git vim htop tree
+
+# 安装开发工具
+sudo apt install -y build-essential python3-dev
+
+# 安装Node.js (使用NodeSource仓库)
+curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -
+sudo apt-get install -y nodejs
+
+# 验证安装
+node --version
+npm --version</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="workflow-step">
+                                    <h4>步骤2: 数据库安装</h4>
+                                    <div class="code-block">
+                                        <pre><code># 安装MySQL
+sudo apt install mysql-server
+sudo systemctl start mysql
+sudo mysql_secure_installation
+
+# 安装PostgreSQL
+sudo apt install postgresql postgresql-contrib
+sudo systemctl start postgresql
+
+# 安装Redis
+sudo apt install redis-server
+sudo systemctl start redis-server</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="workflow-step">
+                                    <h4>步骤3: Web服务器配置</h4>
+                                    <div class="code-block">
+                                        <pre><code># 安装Nginx
+sudo apt install nginx
+sudo systemctl start nginx
+
+# 配置防火墙
+sudo ufw allow OpenSSH
+sudo ufw allow 'Nginx Full'
+sudo ufw --force enable
+
+# 创建网站目录
+sudo mkdir -p /var/www/myapp
+sudo chown -R $USER:$USER /var/www/myapp</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="workflow-step">
+                                    <h4>步骤4: 开发工具配置</h4>
+                                    <div class="code-block">
+                                        <pre><code># 安装VS Code
+wget -qO- https://packages.microsoft.com/keys/microsoft.asc | gpg --dearmor > packages.microsoft.gpg
+sudo install -o root -g root -m 644 packages.microsoft.gpg /etc/apt/keyrings/
+sudo sh -c 'echo "deb [arch=amd64,arm64,armhf signed-by=/etc/apt/keyrings/packages.microsoft.gpg] https://packages.microsoft.com/repos/code stable main" > /etc/apt/sources.list.d/vscode.list'
+sudo apt update
+sudo apt install code
+
+# 安装Postman
+sudo snap install postman
+
+# 安装GitHub CLI
+sudo apt install gh
+gh auth login</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="workflow-step">
+                                    <h4>步骤5: 项目初始化</h4>
+                                    <div class="code-block">
+                                        <pre><code># 创建项目目录
+mkdir ~/projects
+cd ~/projects
+
+# 初始化Git仓库
+git init my-awesome-app
+cd my-awesome-app
+
+# 创建Node.js项目
+npm init -y
+npm install express mongoose dotenv
+
+# 创建Python虚拟环境
+python3 -m venv venv
+source venv/bin/activate
+pip install flask sqlalchemy python-dotenv
+
+# 创建基础项目结构
+mkdir -p src/routes src/models src/controllers
+touch src/app.js .env README.md</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="verification-checklist">
+                                <h4>✅ 配置验证清单</h4>
+                                <div class="checklist-items">
+                                    <div class="check-item">
+                                        <input type="checkbox" id="node-check">
+                                        <label for="node-check">Node.js和npm正常工作</label>
+                                    </div>
+                                    <div class="check-item">
+                                        <input type="checkbox" id="python-check">
+                                        <label for="python-check">Python和pip正常工作</label>
+                                    </div>
+                                    <div class="check-item">
+                                        <input type="checkbox" id="mysql-check">
+                                        <label for="mysql-check">MySQL服务运行正常</label>
+                                    </div>
+                                    <div class="check-item">
+                                        <input type="checkbox" id="nginx-check">
+                                        <label for="nginx-check">Nginx服务运行正常</label>
+                                    </div>
+                                    <div class="check-item">
+                                        <input type="checkbox" id="git-check">
+                                        <label for="git-check">Git和GitHub CLI配置完成</label>
+                                    </div>
+                                    <div class="check-item">
+                                        <input type="checkbox" id="vscode-check">
+                                        <label for="vscode-check">VS Code安装并配置扩展</label>
+                                    </div>
+                                    <div class="check-item">
+                                        <input type="checkbox" id="postman-check">
+                                        <label for="postman-check">Postman或其他API测试工具可用</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 导航按钮 -->
+    <section class="lesson-navigation">
+        <div class="container">
+            <div class="nav-buttons">
+                <a href="environment-setup.html" class="btn btn-secondary">
+                    ← 上一模块: 环境搭建
+                </a>
+                <a href="database-operations.html" class="btn btn-primary">
+                    下一模块: 数据库操作 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 VibeCoding. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
