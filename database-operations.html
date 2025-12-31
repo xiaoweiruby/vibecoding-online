@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模块4: 数据库操作 - VibeCoding免费课程</title>
+    <meta name="description" content="学习数据库基础概念、SQL操作和数据建模，掌握数据存储和管理技能。">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>VibeCoding</h1>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="free-course.html">免费课程</a>
+                <a href="index.html#about">付费课程</a>
+                <a href="index.html#author">导师介绍</a>
+                <a href="index.html#contact">联系我们</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="mobile-nav-overlay"></div>
+    </header>
+
+    <!-- 模块标题 -->
+    <section class="module-hero">
+        <div class="container">
+            <div class="module-breadcrumb">
+                <a href="free-course.html">免费课程</a> > 模块4: 数据库操作
+            </div>
+            <h1 class="module-title">
+                <span class="module-icon">🗄️</span>
+                模块4: 数据库操作
+            </h1>
+            <p class="module-description">
+                掌握数据库的基本概念和操作，学习数据存储和管理。
+                从SQL基础到数据建模，构建完整的数据处理能力。
+            </p>
+            <div class="module-meta-info">
+                <div class="meta-item">
+                    <span class="meta-label">预计学习时间:</span>
+                    <span class="meta-value">6小时</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">难度等级:</span>
+                    <span class="meta-value difficulty-intermediate">基础</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">先修知识:</span>
+                    <span class="meta-value">环境搭建基础</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程内容 -->
+    <section class="course-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- 左侧目录 -->
+                <div class="content-sidebar">
+                    <div class="sidebar-sticky">
+                        <h3>课程目录</h3>
+                        <nav class="lesson-nav">
+                            <a href="#lesson-1" class="lesson-link active">4.1 数据库基础概念</a>
+                            <a href="#lesson-2" class="lesson-link">4.2 SQL基础操作</a>
+                            <a href="#lesson-3" class="lesson-link">4.3 数据建模设计</a>
+                            <a href="#lesson-4" class="lesson-link">4.4 数据库连接</a>
+                            <a href="#lesson-5" class="lesson-link">4.5 常用数据库</a>
+                            <a href="#practice" class="lesson-link">4.6 实践练习</a>
+                        </nav>
+                        <div class="progress-section">
+                            <h4>学习进度</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <p class="progress-text">0 / 6 课时完成</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧内容 -->
+                <div class="content-main">
+                    <!-- 课时1 -->
+                    <div id="lesson-1" class="lesson-section">
+                        <h2>4.1 数据库基础概念</h2>
+                        <div class="lesson-content">
+                            <h3>什么是数据库？</h3>
+                            <p>数据库是存储和管理数据的仓库，按照数据结构来组织、存储和管理数据。</p>
+
+                            <h4>数据库类型</h4>
+                            <div class="db-types">
+                                <div class="db-type">
+                                    <h5>关系型数据库 (RDBMS)</h5>
+                                    <p>使用表格存储数据，支持SQL查询</p>
+                                    <ul>
+                                        <li>MySQL</li>
+                                        <li>PostgreSQL</li>
+                                        <li>SQLite</li>
+                                    </ul>
+                                </div>
+                                <div class="db-type">
+                                    <h5>NoSQL数据库</h5>
+                                    <p>非关系型数据库，更灵活的数据结构</p>
+                                    <ul>
+                                        <li>MongoDB</li>
+                                        <li>Redis</li>
+                                        <li>Cassandra</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <h4>核心概念</h4>
+                            <ul>
+                                <li><strong>表(Table):</strong> 数据存储的基本单位</li>
+                                <li><strong>行(Row):</strong> 表中的一条记录</li>
+                                <li><strong>列(Column):</strong> 数据字段</li>
+                                <li><strong>主键(Primary Key):</strong> 唯一标识记录</li>
+                                <li><strong>外键(Foreign Key):</strong> 表间关系</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 课时2 -->
+                    <div id="lesson-2" class="lesson-section">
+                        <h2>4.2 SQL基础操作</h2>
+                        <div class="lesson-content">
+                            <h3>SQL语言简介</h3>
+                            <p>SQL (Structured Query Language) 是操作关系型数据库的标准语言。</p>
+
+                            <h4>数据查询 (SELECT)</h4>
+                            <div class="code-block">
+                                <pre><code>-- 查询所有用户
+SELECT * FROM users;
+
+-- 查询特定字段
+SELECT name, email FROM users;
+
+-- 带条件的查询
+SELECT * FROM users WHERE age > 18;
+
+-- 排序查询
+SELECT * FROM users ORDER BY created_at DESC;</code></pre>
+                            </div>
+
+                            <h4>数据插入 (INSERT)</h4>
+                            <div class="code-block">
+                                <pre><code>-- 插入新用户
+INSERT INTO users (name, email, age)
+VALUES ('张三', 'zhangsan@example.com', 25);
+
+-- 批量插入
+INSERT INTO users (name, email, age) VALUES
+('李四', 'lisi@example.com', 30),
+('王五', 'wangwu@example.com', 28);</code></pre>
+                            </div>
+
+                            <h4>数据更新 (UPDATE)</h4>
+                            <div class="code-block">
+                                <pre><code>-- 更新用户信息
+UPDATE users
+SET age = 26, updated_at = NOW()
+WHERE id = 1;</code></pre>
+                            </div>
+
+                            <h4>数据删除 (DELETE)</h4>
+                            <div class="code-block">
+                                <pre><code>-- 删除用户
+DELETE FROM users WHERE id = 1;
+
+-- 删除所有数据（慎用）
+DELETE FROM users;</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时3 -->
+                    <div id="lesson-3" class="lesson-section">
+                        <h2>4.3 数据建模设计</h2>
+                        <div class="lesson-content">
+                            <h3>数据库设计原则</h3>
+                            <p>良好的数据库设计是高效应用的基础。</p>
+
+                            <h4>规范化 (Normalization)</h4>
+                            <ul>
+                                <li><strong>第一范式 (1NF):</strong> 确保每列都是原子值</li>
+                                <li><strong>第二范式 (2NF):</strong> 消除部分依赖</li>
+                                <li><strong>第三范式 (3NF):</strong> 消除传递依赖</li>
+                            </ul>
+
+                            <h4>表关系</h4>
+                            <div class="relationships">
+                                <div class="relation">
+                                    <h5>一对一 (1:1)</h5>
+                                    <p>一个记录对应另一个记录</p>
+                                    <p>例：用户和用户详情</p>
+                                </div>
+                                <div class="relation">
+                                    <h5>一对多 (1:N)</h5>
+                                    <p>一个记录对应多个记录</p>
+                                    <p>例：用户和订单</p>
+                                </div>
+                                <div class="relation">
+                                    <h5>多对多 (N:N)</h5>
+                                    <p>多个记录对应多个记录</p>
+                                    <p>例：学生和课程（通过选课表关联）</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时4 -->
+                    <div id="lesson-4" class="lesson-section">
+                        <h2>4.4 数据库连接</h2>
+                        <div class="lesson-content">
+                            <h3>编程语言连接数据库</h3>
+                            <p>学习如何在代码中连接和操作数据库。</p>
+
+                            <h4>Node.js连接MySQL</h4>
+                            <div class="code-block">
+                                <pre><code>const mysql = require('mysql2');
+
+const connection = mysql.createConnection({
+  host: 'localhost',
+  user: 'root',
+  password: 'password',
+  database: 'myapp'
+});
+
+// 查询数据
+connection.query('SELECT * FROM users', (err, results) => {
+  if (err) throw err;
+  console.log(results);
+});
+
+connection.end();</code></pre>
+                            </div>
+
+                            <h4>Python连接SQLite</h4>
+                            <div class="code-block">
+                                <pre><code>import sqlite3
+
+# 连接数据库
+conn = sqlite3.connect('example.db')
+cursor = conn.cursor()
+
+# 创建表
+cursor.execute('''
+CREATE TABLE IF NOT EXISTS users (
+    id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL,
+    email TEXT UNIQUE
+)
+''')
+
+# 插入数据
+cursor.execute("INSERT INTO users (name, email) VALUES (?, ?)",
+              ('张三', 'zhangsan@example.com'))
+
+conn.commit()
+conn.close()</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时5 -->
+                    <div id="lesson-5" class="lesson-section">
+                        <h2>4.5 常用数据库</h2>
+                        <div class="lesson-content">
+                            <h3>主流数据库选择</h3>
+
+                            <div class="databases">
+                                <div class="database-card">
+                                    <h4>MySQL</h4>
+                                    <p>最流行的开源关系型数据库</p>
+                                    <div class="code-block">
+                                        <pre><code># 安装
+sudo apt install mysql-server
+
+# 连接
+mysql -u root -p</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="database-card">
+                                    <h4>PostgreSQL</h4>
+                                    <p>功能强大的开源数据库</p>
+                                    <div class="code-block">
+                                        <pre><code># 安装
+sudo apt install postgresql
+
+# 连接
+psql -U postgres</code></pre>
+                                    </div>
+                                </div>
+
+                                <div class="database-card">
+                                    <h4>SQLite</h4>
+                                    <p>轻量级嵌入式数据库</p>
+                                    <div class="code-block">
+                                        <pre><code># Python内置支持
+import sqlite3
+
+# 无需单独安装</code></pre>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 实践练习 -->
+                    <div id="practice" class="lesson-section">
+                        <h2>4.6 实践练习</h2>
+                        <div class="lesson-content">
+                            <h3>数据库操作练习</h3>
+
+                            <div class="exercise">
+                                <h4>练习1: 创建用户管理系统数据库</h4>
+                                <div class="code-block">
+                                    <pre><code>-- 创建数据库
+CREATE DATABASE user_management;
+
+-- 使用数据库
+USE user_management;
+
+-- 创建用户表
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    username VARCHAR(50) NOT NULL UNIQUE,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+-- 创建文章表
+CREATE TABLE posts (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    user_id INT,
+    title VARCHAR(200) NOT NULL,
+    content TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    FOREIGN KEY (user_id) REFERENCES users(id)
+);</code></pre>
+                                </div>
+                            </div>
+
+                            <div class="exercise">
+                                <h4>练习2: 基础CRUD操作</h4>
+                                <div class="code-block">
+                                    <pre><code>-- 插入用户
+INSERT INTO users (username, email, password)
+VALUES ('john_doe', 'john@example.com', 'hashed_password');
+
+-- 查询用户
+SELECT * FROM users WHERE username = 'john_doe';
+
+-- 更新用户信息
+UPDATE users SET email = 'new_email@example.com'
+WHERE username = 'john_doe';
+
+-- 删除用户
+DELETE FROM users WHERE username = 'john_doe';</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 导航按钮 -->
+    <section class="lesson-navigation">
+        <div class="container">
+            <div class="nav-buttons">
+                <a href="software-installation.html" class="btn btn-secondary">
+                    ← 上一模块: 软件安装
+                </a>
+                <a href="ai-integration.html" class="btn btn-primary">
+                    下一模块: AI能力接入 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 VibeCoding. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

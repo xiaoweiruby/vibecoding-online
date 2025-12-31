@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模块5: AI能力接入 - VibeCoding免费课程</title>
+    <meta name="description" content="学习如何在项目中集成AI能力，提升应用智能化水平。">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>VibeCoding</h1>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="free-course.html">免费课程</a>
+                <a href="index.html#about">付费课程</a>
+                <a href="index.html#author">导师介绍</a>
+                <a href="index.html#contact">联系我们</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="mobile-nav-overlay"></div>
+    </header>
+
+    <!-- 模块标题 -->
+    <section class="module-hero">
+        <div class="container">
+            <div class="module-breadcrumb">
+                <a href="free-course.html">免费课程</a> > 模块5: AI能力接入
+            </div>
+            <h1 class="module-title">
+                <span class="module-icon">🤖</span>
+                模块5: AI能力接入
+            </h1>
+            <p class="module-description">
+                学习如何在项目中集成AI能力，提升应用智能化水平。
+                从API调用到模型集成，掌握AI应用开发技能。
+            </p>
+            <div class="module-meta-info">
+                <div class="meta-item">
+                    <span class="meta-label">预计学习时间:</span>
+                    <span class="meta-value">5小时</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">难度等级:</span>
+                    <span class="meta-value difficulty-advanced">中级</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">先修知识:</span>
+                    <span class="meta-value">编程基础 + 网络知识</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程内容 -->
+    <section class="course-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- 左侧目录 -->
+                <div class="content-sidebar">
+                    <div class="sidebar-sticky">
+                        <h3>课程目录</h3>
+                        <nav class="lesson-nav">
+                            <a href="#lesson-1" class="lesson-link active">5.1 AI API基础</a>
+                            <a href="#lesson-2" class="lesson-link">5.2 OpenAI集成</a>
+                            <a href="#lesson-3" class="lesson-link">5.3 图像识别</a>
+                            <a href="#lesson-4" class="lesson-link">5.4 自然语言处理</a>
+                            <a href="#lesson-5" class="lesson-link">5.5 错误处理</a>
+                            <a href="#practice" class="lesson-link">5.6 实践项目</a>
+                        </nav>
+                        <div class="progress-section">
+                            <h4>学习进度</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <p class="progress-text">0 / 6 课时完成</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧内容 -->
+                <div class="content-main">
+                    <!-- 课时1 -->
+                    <div id="lesson-1" class="lesson-section">
+                        <h2>5.1 AI API基础</h2>
+                        <div class="lesson-content">
+                            <h3>什么是AI API？</h3>
+                            <p>AI API允许开发者通过网络请求访问AI模型的能力，而无需自己训练和维护模型。</p>
+
+                            <h4>API工作原理</h4>
+                            <div class="api-flow">
+                                <div class="flow-step">
+                                    <div class="step-number">1</div>
+                                    <div class="step-desc">发送请求</div>
+                                </div>
+                                <div class="flow-arrow">→</div>
+                                <div class="flow-step">
+                                    <div class="step-number">2</div>
+                                    <div class="step-desc">AI处理</div>
+                                </div>
+                                <div class="flow-arrow">→</div>
+                                <div class="flow-step">
+                                    <div class="step-number">3</div>
+                                    <div class="step-desc">返回结果</div>
+                                </div>
+                            </div>
+
+                            <h4>常用AI服务</h4>
+                            <div class="ai-services">
+                                <div class="service-card">
+                                    <h5>OpenAI GPT</h5>
+                                    <p>强大的文本生成和对话AI</p>
+                                </div>
+                                <div class="service-card">
+                                    <h5>Google AI</h5>
+                                    <p>多模态AI服务</p>
+                                </div>
+                                <div class="service-card">
+                                    <h5>百度AI</h5>
+                                    <p>中文AI服务</p>
+                                </div>
+                                <div class="service-card">
+                                    <h5>阿里云AI</h5>
+                                    <p>企业级AI服务</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时2 -->
+                    <div id="lesson-2" class="lesson-section">
+                        <h2>5.2 OpenAI集成</h2>
+                        <div class="lesson-content">
+                            <h3>OpenAI API使用</h3>
+                            <p>学习如何使用OpenAI的GPT模型进行文本生成和对话。</p>
+
+                            <h4>获取API密钥</h4>
+                            <ol>
+                                <li>访问 <a href="https://platform.openai.com" target="_blank">OpenAI平台</a></li>
+                                <li>注册账户并完成验证</li>
+                                <li>在API Keys页面创建新的密钥</li>
+                                <li>安全保存密钥，不要在代码中明文存储</li>
+                            </ol>
+
+                            <h4>Node.js调用示例</h4>
+                            <div class="code-block">
+                                <pre><code>const OpenAI = require('openai');
+
+const openai = new OpenAI({
+  apiKey: process.env.OPENAI_API_KEY
+});
+
+async function generateText() {
+  try {
+    const completion = await openai.chat.completions.create({
+      model: "gpt-3.5-turbo",
+      messages: [
+        {"role": "user", "content": "写一首关于编程的诗"}
+      ],
+      max_tokens: 150
+    });
+
+    console.log(completion.choices[0].message.content);
+  } catch (error) {
+    console.error('Error:', error);
+  }
+}
+
+generateText();</code></pre>
+                            </div>
+
+                            <h4>Python调用示例</h4>
+                            <div class="code-block">
+                                <pre><code>import openai
+import os
+
+openai.api_key = os.getenv('OPENAI_API_KEY')
+
+def generate_response(prompt):
+    try:
+        response = openai.ChatCompletion.create(
+            model="gpt-3.5-turbo",
+            messages=[
+                {"role": "user", "content": prompt}
+            ],
+            max_tokens=150
+        )
+        return response.choices[0].message.content
+    except Exception as e:
+        return f"Error: {str(e)}"
+
+# 使用示例
+result = generate_response("解释什么是机器学习")
+print(result)</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时3 -->
+                    <div id="lesson-3" class="lesson-section">
+                        <h2>5.3 图像识别</h2>
+                        <div class="lesson-content">
+                            <h3>AI图像处理</h3>
+                            <p>使用AI进行图像识别、分类和生成。</p>
+
+                            <h4>图像分类API</h4>
+                            <div class="code-block">
+                                <pre><code>const axios = require('axios');
+const FormData = require('form-data');
+
+async function classifyImage(imagePath) {
+  const form = new FormData();
+  form.append('image', require('fs').createReadStream(imagePath));
+
+  try {
+    const response = await axios.post('https://api.example.com/classify', form, {
+      headers: {
+        ...form.getHeaders(),
+        'Authorization': 'Bearer YOUR_API_KEY'
+      }
+    });
+
+    console.log('识别结果:', response.data);
+  } catch (error) {
+    console.error('识别失败:', error.message);
+  }
+}</code></pre>
+                            </div>
+
+                            <h4>人脸识别应用</h4>
+                            <div class="code-block">
+                                <pre><code>// 简单的表情识别
+async function detectEmotion(imageUrl) {
+  const response = await fetch('/api/emotion-detection', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({ image_url: imageUrl })
+  });
+
+  const result = await response.json();
+  return result.emotions; // ['happy', 'surprised']
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时4 -->
+                    <div id="lesson-4" class="lesson-section">
+                        <h2>5.4 自然语言处理</h2>
+                        <div class="lesson-content">
+                            <h3>NLP应用场景</h3>
+                            <p>自然语言处理在智能客服、内容分析等领域广泛应用。</p>
+
+                            <h4>文本情感分析</h4>
+                            <div class="code-block">
+                                <pre><code>async function analyzeSentiment(text) {
+  const response = await fetch('/api/sentiment-analysis', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify({ text: text })
+  });
+
+  const result = await response.json();
+  return {
+    sentiment: result.sentiment, // 'positive', 'negative', 'neutral'
+    confidence: result.confidence
+  };
+}
+
+// 使用示例
+analyzeSentiment("这个产品非常棒！我很喜欢！")
+  .then(result => console.log(result));</code></pre>
+                            </div>
+
+                            <h4>智能客服机器人</h4>
+                            <div class="code-block">
+                                <pre><code>class Chatbot {
+  constructor(apiKey) {
+    this.apiKey = apiKey;
+  }
+
+  async respond(message, context = []) {
+    const messages = [
+      ...context,
+      { role: 'user', content: message }
+    ];
+
+    const response = await fetch('/api/chat', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Authorization': `Bearer ${this.apiKey}`
+      },
+      body: JSON.stringify({ messages })
+    });
+
+    const data = await response.json();
+    return data.response;
+  }
+}</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时5 -->
+                    <div id="lesson-5" class="lesson-section">
+                        <h2>5.5 错误处理和优化</h2>
+                        <div class="lesson-content">
+                            <h3>API调用错误处理</h3>
+                            <p>AI API调用可能出现各种错误，需要妥善处理。</p>
+
+                            <h4>常见的错误类型</h4>
+                            <ul>
+                                <li><strong>网络错误:</strong> 连接超时、DNS解析失败</li>
+                                <li><strong>认证错误:</strong> API密钥无效或过期</li>
+                                <li><strong>配额限制:</strong> 超出使用限制</li>
+                                <li><strong>服务错误:</strong> 服务器内部错误</li>
+                                <li><strong>数据格式错误:</strong> 请求参数不符合要求</li>
+                            </ul>
+
+                            <h4>错误处理示例</h4>
+                            <div class="code-block">
+                                <pre><code>async function safeApiCall(apiFunction, ...args) {
+  const maxRetries = 3;
+  let retryCount = 0;
+
+  while (retryCount < maxRetries) {
+    try {
+      const result = await apiFunction(...args);
+      return result;
+    } catch (error) {
+      retryCount++;
+
+      if (error.status === 401) {
+        throw new Error('API密钥无效');
+      } else if (error.status === 429) {
+        // 配额限制，等待后重试
+        await new Promise(resolve => setTimeout(resolve, 1000 * retryCount));
+      } else if (error.status >= 500) {
+        // 服务器错误，重试
+        await new Promise(resolve => setTimeout(resolve, 500 * retryCount));
+      } else {
+        // 其他错误，不重试
+        throw error;
+      }
+    }
+  }
+
+  throw new Error('达到最大重试次数');
+}</code></pre>
+                            </div>
+
+                            <h4>性能优化</h4>
+                            <ul>
+                                <li><strong>缓存结果:</strong> 对相同请求进行缓存</li>
+                                <li><strong>批量处理:</strong> 将多个请求合并处理</li>
+                                <li><strong>异步处理:</strong> 使用Promise.all并发请求</li>
+                                <li><strong>压缩数据:</strong> 减少传输数据大小</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 实践项目 -->
+                    <div id="practice" class="lesson-section">
+                        <h2>5.6 实践项目：智能聊天助手</h2>
+                        <div class="lesson-content">
+                            <h3>项目目标</h3>
+                            <p>创建一个简单的智能聊天助手，可以回答问题并进行基本的情感分析。</p>
+
+                            <h4>项目结构</h4>
+                            <div class="project-structure">
+                                <div class="code-block">
+                                    <pre><code>smart-chatbot/
+├── server.js          # 后端服务器
+├── public/
+│   ├── index.html      # 前端界面
+│   ├── script.js       # 前端逻辑
+│   └── styles.css      # 样式文件
+├── package.json        # 项目配置
+└── .env               # 环境变量</code></pre>
+                                </div>
+                            </div>
+
+                            <h4>核心功能实现</h4>
+                            <div class="implementation">
+                                <h5>1. 后端API (server.js)</h5>
+                                <div class="code-block">
+                                    <pre><code>const express = require('express');
+const OpenAI = require('openai');
+require('dotenv').config();
+
+const app = express();
+const openai = new OpenAI({
+  apiKey: process.env.OPENAI_API_KEY
+});
+
+app.use(express.json());
+app.use(express.static('public'));
+
+app.post('/api/chat', async (req, res) => {
+  try {
+    const { message } = req.body;
+
+    const completion = await openai.chat.completions.create({
+      model: "gpt-3.5-turbo",
+      messages: [
+        {"role": "system", "content": "你是一个友好的聊天助手"},
+        {"role": "user", "content": message}
+      ],
+      max_tokens: 150
+    });
+
+    res.json({
+      response: completion.choices[0].message.content
+    });
+  } catch (error) {
+    res.status(500).json({ error: error.message });
+  }
+});
+
+app.listen(3000, () => {
+  console.log('服务器运行在 http://localhost:3000');
+});</code></pre>
+                                </div>
+
+                                <h5>2. 前端界面 (index.html)</h5>
+                                <div class="code-block">
+                                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;智能聊天助手&lt;/title&gt;
+    &lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;div class="chat-container"&gt;
+        &lt;div id="chat-messages"&gt;&lt;/div&gt;
+        &lt;div class="input-container"&gt;
+            &lt;input type="text" id="message-input" placeholder="输入消息..."&gt;
+            &lt;button id="send-button"&gt;发送&lt;/button&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+    &lt;script src="script.js"&gt;&lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                                </div>
+                            </div>
+
+                            <h4>部署和测试</h4>
+                            <ol>
+                                <li>安装依赖： <code>npm install</code></li>
+                                <li>配置环境变量：创建.env文件</li>
+                                <li>启动服务器： <code>node server.js</code></li>
+                                <li>在浏览器中打开测试</li>
+                            </ol>
+
+                            <div class="project-tips">
+                                <h4>💡 项目建议</h4>
+                                <ul>
+                                    <li>添加消息历史记录功能</li>
+                                    <li>实现多轮对话上下文</li>
+                                    <li>添加打字机效果</li>
+                                    <li>集成语音识别功能</li>
+                                    <li>添加用户认证和会话管理</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 导航按钮 -->
+    <section class="lesson-navigation">
+        <div class="container">
+            <div class="nav-buttons">
+                <a href="database-operations.html" class="btn btn-secondary">
+                    ← 上一模块: 数据库操作
+                </a>
+                <a href="payment-integration.html" class="btn btn-primary">
+                    下一模块: 支付对接 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 VibeCoding. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

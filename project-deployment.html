@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模块7: 项目部署上线 - VibeCoding免费课程</title>
+    <meta name="description" content="学习将项目部署到服务器，让应用真正运行在互联网上。">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>VibeCoding</h1>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="free-course.html">免费课程</a>
+                <a href="index.html#about">付费课程</a>
+                <a href="index.html#author">导师介绍</a>
+                <a href="index.html#contact">联系我们</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="mobile-nav-overlay"></div>
+    </header>
+
+    <!-- 模块标题 -->
+    <section class="module-hero">
+        <div class="container">
+            <div class="module-breadcrumb">
+                <a href="free-course.html">免费课程</a> > 模块7: 项目部署上线
+            </div>
+            <h1 class="module-title">
+                <span class="module-icon">🚀</span>
+                模块7: 项目部署上线
+            </h1>
+            <p class="module-description">
+                学习将项目部署到服务器，让应用真正运行在互联网上。
+                从服务器选择到性能优化，掌握完整部署流程。
+            </p>
+            <div class="module-meta-info">
+                <div class="meta-item">
+                    <span class="meta-label">预计学习时间:</span>
+                    <span class="meta-value">6小时</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">难度等级:</span>
+                    <span class="meta-value difficulty-advanced">中级</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">先修知识:</span>
+                    <span class="meta-value">环境搭建 + 数据库基础</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程内容 -->
+    <section class="course-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- 左侧目录 -->
+                <div class="content-sidebar">
+                    <div class="sidebar-sticky">
+                        <h3>课程目录</h3>
+                        <nav class="lesson-nav">
+                            <a href="#lesson-1" class="lesson-link active">7.1 服务器选择</a>
+                            <a href="#lesson-2" class="lesson-link">7.2 服务器配置</a>
+                            <a href="#lesson-3" class="lesson-link">7.3 应用部署</a>
+                            <a href="#lesson-4" class="lesson-link">7.4 数据库部署</a>
+                            <a href="#lesson-5" class="lesson-link">7.5 性能优化</a>
+                            <a href="#lesson-6" class="lesson-link">7.6 监控维护</a>
+                            <a href="#practice" class="lesson-link">7.7 完整部署</a>
+                        </nav>
+                        <div class="progress-section">
+                            <h4>学习进度</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <p class="progress-text">0 / 7 课时完成</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧内容 -->
+                <div class="content-main">
+                    <!-- 课时1 -->
+                    <div id="lesson-1" class="lesson-section">
+                        <h2>7.1 服务器选择</h2>
+                        <div class="lesson-content">
+                            <h3>云服务器 vs 传统主机</h3>
+                            <p>了解不同服务器类型的特点和适用场景。</p>
+
+                            <div class="server-types">
+                                <div class="server-type">
+                                    <h4>云服务器 (推荐)</h4>
+                                    <div class="advantages">
+                                        <h5>优点</h5>
+                                        <ul>
+                                            <li>弹性伸缩，按需付费</li>
+                                            <li>全球数据中心可选</li>
+                                            <li>丰富的管理工具</li>
+                                            <li>高可用性和容灾</li>
+                                        </ul>
+                                    </div>
+                                    <div class="providers">
+                                        <h5>主要提供商</h5>
+                                        <ul>
+                                            <li><strong>AWS EC2:</strong> 功能最全，学习成本高</li>
+                                            <li><strong>阿里云ECS:</strong> 国内用户友好</li>
+                                            <li><strong>腾讯云CVM:</strong> 丰富的国内服务</li>
+                                            <li><strong>华为云ECS:</strong> 企业级服务</li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <div class="server-type">
+                                    <h4>VPS主机</h4>
+                                    <div class="advantages">
+                                        <h5>优点</h5>
+                                        <ul>
+                                            <li>价格相对较低</li>
+                                            <li>完全的控制权</li>
+                                            <li>适合小型项目</li>
+                                        </ul>
+                                        <h5>缺点</h5>
+                                        <ul>
+                                            <li>扩展性有限</li>
+                                            <li>维护成本较高</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <h4>配置选择建议</h4>
+                            <div class="config-recommendations">
+                                <div class="config-card">
+                                    <h5>个人项目/学习</h5>
+                                    <ul>
+                                        <li>CPU: 1-2核</li>
+                                        <li>内存: 1-2GB</li>
+                                        <li>存储: 20-40GB</li>
+                                        <li>带宽: 1-3Mbps</li>
+                                    </ul>
+                                </div>
+                                <div class="config-card">
+                                    <h5>小型应用</h5>
+                                    <ul>
+                                        <li>CPU: 2-4核</li>
+                                        <li>内存: 2-4GB</li>
+                                        <li>存储: 40-80GB</li>
+                                        <li>带宽: 3-5Mbps</li>
+                                    </ul>
+                                </div>
+                                <div class="config-card">
+                                    <h5>中型应用</h5>
+                                    <ul>
+                                        <li>CPU: 4-8核</li>
+                                        <li>内存: 8-16GB</li>
+                                        <li>存储: 100-200GB</li>
+                                        <li>带宽: 5-10Mbps</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时2 -->
+                    <div id="lesson-2" class="lesson-section">
+                        <h2>7.2 服务器配置</h2>
+                        <div class="lesson-content">
+                            <h3>基础环境配置</h3>
+                            <p>服务器购买后需要进行基础配置，确保安全和稳定运行。</p>
+
+                            <h4>系统更新</h4>
+                            <div class="code-block">
+                                <pre><code># Ubuntu/Debian
+sudo apt update
+sudo apt upgrade -y
+
+# CentOS/RHEL
+sudo yum update -y
+# 或者
+sudo dnf update -y</code></pre>
+                            </div>
+
+                            <h4>创建非root用户</h4>
+                            <div class="code-block">
+                                <pre><code># 创建新用户
+sudo adduser deploy
+
+# 给用户sudo权限
+sudo usermod -aG sudo deploy
+
+# 切换到新用户
+su - deploy</code></pre>
+                            </div>
+
+                            <h4>SSH密钥配置</h4>
+                            <div class="code-block">
+                                <pre><code># 本地生成SSH密钥
+ssh-keygen -t rsa -b 4096 -C "your_email@example.com"
+
+# 复制公钥到服务器
+ssh-copy-id deploy@your_server_ip
+
+# 配置SSH只允许密钥登录
+sudo nano /etc/ssh/sshd_config
+# 设置: PasswordAuthentication no
+# 重启SSH服务
+sudo systemctl restart ssh</code></pre>
+                            </div>
+
+                            <h4>防火墙配置</h4>
+                            <div class="code-block">
+                                <pre><code># Ubuntu使用ufw
+sudo ufw enable
+sudo ufw allow ssh
+sudo ufw allow 80
+sudo ufw allow 443
+
+# CentOS使用firewalld
+sudo firewall-cmd --permanent --add-service=http
+sudo firewall-cmd --permanent --add-service=https
+sudo firewall-cmd --reload</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时3 -->
+                    <div id="lesson-3" class="lesson-section">
+                        <h2>7.3 应用部署</h2>
+                        <div class="lesson-content">
+                            <h3>Node.js应用部署</h3>
+
+                            <h4>使用PM2进程管理</h4>
+                            <div class="code-block">
+                                <pre><code># 全局安装PM2
+npm install -g pm2
+
+# 启动应用
+pm2 start app.js --name "my-app"
+
+# 查看状态
+pm2 list
+
+# 查看日志
+pm2 logs
+
+# 重启应用
+pm2 restart my-app
+
+# 设置开机自启
+pm2 startup
+pm2 save</code></pre>
+                            </div>
+
+                            <h4>Python应用部署</h4>
+                            <div class="code-block">
+                                <pre><code># 使用Gunicorn
+pip install gunicorn
+
+# 启动应用
+gunicorn --bind 0.0.0.0:8000 myapp:app
+
+# 使用Supervisor管理进程
+sudo apt install supervisor
+sudo nano /etc/supervisor/conf.d/myapp.conf</code></pre>
+                            </div>
+
+                            <h4>Nginx反向代理</h4>
+                            <div class="code-block">
+                                <pre><code>sudo apt install nginx
+
+# 配置站点
+sudo nano /etc/nginx/sites-available/myapp
+
+server {
+    listen 80;
+    server_name your_domain.com;
+
+    location / {
+        proxy_pass http://127.0.0.1:3000;
+        proxy_set_header Host $host;
+        proxy_set_header X-Real-IP $remote_addr;
+    }
+}
+
+# 启用配置
+sudo ln -s /etc/nginx/sites-available/myapp /etc/nginx/sites-enabled/
+sudo nginx -t
+sudo systemctl restart nginx</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时4 -->
+                    <div id="lesson-4" class="lesson-section">
+                        <h2>7.4 数据库部署</h2>
+                        <div class="lesson-content">
+                            <h3>MySQL数据库部署</h3>
+                            <div class="code-block">
+                                <pre><code># 安装MySQL
+sudo apt install mysql-server
+
+# 安全配置
+sudo mysql_secure_installation
+
+# 创建数据库和用户
+sudo mysql
+
+CREATE DATABASE myapp_db;
+CREATE USER 'myapp_user'@'localhost' IDENTIFIED BY 'secure_password';
+GRANT ALL PRIVILEGES ON myapp_db.* TO 'myapp_user'@'localhost';
+FLUSH PRIVILEGES;
+EXIT;</code></pre>
+                            </div>
+
+                            <h3>PostgreSQL部署</h3>
+                            <div class="code-block">
+                                <pre><code># 安装PostgreSQL
+sudo apt install postgresql postgresql-contrib
+
+# 切换到postgres用户
+sudo -u postgres psql
+
+# 创建用户和数据库
+CREATE USER myapp_user WITH PASSWORD 'secure_password';
+CREATE DATABASE myapp_db OWNER myapp_user;
+GRANT ALL PRIVILEGES ON DATABASE myapp_db TO myapp_user;</code></pre>
+                            </div>
+
+                            <h4>数据库备份</h4>
+                            <div class="code-block">
+                                <pre><code># MySQL备份
+mysqldump -u myapp_user -p myapp_db > backup.sql
+
+# PostgreSQL备份
+pg_dump -U myapp_user myapp_db > backup.sql
+
+# 恢复备份
+mysql -u myapp_user -p myapp_db < backup.sql
+psql -U myapp_user myapp_db < backup.sql</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时5 -->
+                    <div id="lesson-5" class="lesson-section">
+                        <h2>7.5 性能优化</h2>
+                        <div class="lesson-content">
+                            <h3>应用层优化</h3>
+                            <ul>
+                                <li><strong>代码优化:</strong> 使用合适的数据结构和算法</li>
+                                <li><strong>缓存策略:</strong> 实现Redis缓存</li>
+                                <li><strong>异步处理:</strong> 使用消息队列处理耗时任务</li>
+                                <li><strong>压缩传输:</strong> 启用Gzip压缩</li>
+                            </ul>
+
+                            <h4>Nginx优化配置</h4>
+                            <div class="code-block">
+                                <pre><code># /etc/nginx/nginx.conf
+worker_processes auto;
+worker_connections 1024;
+
+# 启用gzip
+gzip on;
+gzip_types text/plain text/css application/json application/javascript;
+
+# 静态文件缓存
+location ~* \.(js|css|png|jpg|jpeg|gif|ico|svg)$ {
+    expires 1y;
+    add_header Cache-Control "public, immutable";
+}</code></pre>
+                            </div>
+
+                            <h3>数据库优化</h3>
+                            <ul>
+                                <li><strong>索引优化:</strong> 为查询字段创建适当索引</li>
+                                <li><strong>查询优化:</strong> 避免SELECT *，使用LIMIT</li>
+                                <li><strong>连接池:</strong> 使用连接池减少连接开销</li>
+                                <li><strong>读写分离:</strong> 主从复制架构</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- 课时6 -->
+                    <div id="lesson-6" class="lesson-section">
+                        <h2>7.6 监控维护</h2>
+                        <div class="lesson-content">
+                            <h3>日志管理</h3>
+                            <div class="code-block">
+                                <pre><code># PM2日志轮转
+pm2 install pm2-logrotate
+pm2 set pm2-logrotate:max_size 10M
+pm2 set pm2-logrotate:retain 7
+
+# Nginx日志分析
+sudo apt install goaccess
+goaccess /var/log/nginx/access.log -o report.html --log-format=COMBINED</code></pre>
+                            </div>
+
+                            <h4>健康检查</h4>
+                            <div class="code-block">
+                                <pre><code># 应用健康检查端点
+app.get('/health', (req, res) => {
+  // 检查数据库连接
+  db.query('SELECT 1', (err) => {
+    if (err) {
+      res.status(500).json({ status: 'error' });
+    } else {
+      res.json({ status: 'ok' });
+    }
+  });
+});</code></pre>
+                            </div>
+
+                            <h4>自动化部署</h4>
+                            <p>使用GitHub Actions等CI/CD工具实现自动化部署。</p>
+                            <div class="code-block">
+                                <pre><code># .github/workflows/deploy.yml
+name: Deploy to Production
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v2
+    - name: Deploy to server
+      run: |
+        echo "Deploying to production server..."
+        # 实际部署命令</code></pre>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 完整部署实践 -->
+                    <div id="practice" class="lesson-section">
+                        <h2>7.7 完整部署实践</h2>
+                        <div class="lesson-content">
+                            <h3>部署清单</h3>
+                            <div class="deployment-checklist">
+                                <div class="checklist-section">
+                                    <h4>✅ 准备阶段</h4>
+                                    <ul>
+                                        <li>选择云服务器提供商</li>
+                                        <li>购买合适配置的服务器</li>
+                                        <li>配置域名DNS解析</li>
+                                        <li>准备项目代码</li>
+                                    </ul>
+                                </div>
+
+                                <div class="checklist-section">
+                                    <h4>✅ 服务器配置</h4>
+                                    <ul>
+                                        <li>更新系统和软件包</li>
+                                        <li>创建部署用户</li>
+                                        <li>配置SSH密钥登录</li>
+                                        <li>设置防火墙规则</li>
+                                    </ul>
+                                </div>
+
+                                <div class="checklist-section">
+                                    <h4>✅ 环境部署</h4>
+                                    <ul>
+                                        <li>安装Node.js/Python运行环境</li>
+                                        <li>安装和配置数据库</li>
+                                        <li>安装Nginx反向代理</li>
+                                        <li>安装SSL证书</li>
+                                    </ul>
+                                </div>
+
+                                <div class="checklist-section">
+                                    <h4>✅ 应用部署</h4>
+                                    <ul>
+                                        <li>上传项目代码</li>
+                                        <li>安装项目依赖</li>
+                                        <li>配置环境变量</li>
+                                        <li>启动应用服务</li>
+                                    </ul>
+                                </div>
+
+                                <div class="checklist-section">
+                                    <h4>✅ 测试验证</h4>
+                                    <ul>
+                                        <li>检查应用是否正常运行</li>
+                                        <li>测试数据库连接</li>
+                                        <li>验证API端点</li>
+                                        <li>检查日志输出</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <h4>故障排除指南</h4>
+                            <div class="troubleshooting">
+                                <div class="issue">
+                                    <strong>应用无法启动:</strong> 检查端口占用、依赖安装、环境变量配置
+                                </div>
+                                <div class="issue">
+                                    <strong>数据库连接失败:</strong> 验证连接字符串、用户权限、防火墙设置
+                                </div>
+                                <div class="issue">
+                                    <strong>Nginx配置错误:</strong> 检查配置文件语法、文件权限、重启服务
+                                </div>
+                                <div class="issue">
+                                    <strong>SSL证书问题:</strong> 验证证书路径、域名匹配、证书有效期
+                                </div>
+                            </div>
+
+                            <div class="next-steps">
+                                <h4>🎯 下一步：域名配置</h4>
+                                <p>完成应用部署后，下一个模块将学习如何配置域名和SSL证书，让你的应用有专业的访问地址。</p>
+                                <a href="domain-linking.html" class="btn btn-primary">开始域名配置</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 导航按钮 -->
+    <section class="lesson-navigation">
+        <div class="container">
+            <div class="nav-buttons">
+                <a href="payment-integration.html" class="btn btn-secondary">
+                    ← 上一模块: 支付对接
+                </a>
+                <a href="domain-linking.html" class="btn btn-primary">
+                    下一模块: 域名配置 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 VibeCoding. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
