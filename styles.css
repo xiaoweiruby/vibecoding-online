@@ -1043,6 +1043,400 @@ body {
 }
 
 /* ===================
+   免费工具页面样式
+   =================== */
+
+/* 工具导航栏 */
+.tools-navbar {
+    background: #667eea;
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    margin-top: -1px; /* 消除与上一节的间隙 */
+}
+
+.tools-nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+    white-space: nowrap;
+}
+
+.nav-link:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+.nav-link:active,
+.nav-link:focus {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* 免费工具英雄区域 */
+.free-tools-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 100px 0 80px;
+    color: white;
+    text-align: center;
+}
+
+.free-tools-hero .hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.free-tools-hero .hero-subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    line-height: 1.6;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.tool-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin-top: 3rem;
+}
+
+.tool-stats .stat-item {
+    text-align: center;
+    padding: 1.5rem;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.tool-stats .stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.tool-stats .stat-label {
+    font-size: 1rem;
+    opacity: 0.9;
+}
+
+/* 工具分类导航 */
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.category-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 16px;
+    text-decoration: none;
+    color: #333;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+    display: block;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+    border-color: #667eea;
+}
+
+.category-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.category-card h4 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.category-card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* 工具区域样式 */
+.tools-section {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.tools-section:nth-child(even) {
+    background: white;
+}
+
+.tools-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+/* 工具卡片样式 */
+.tool-card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #e9ecef;
+}
+
+.tool-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.tool-header {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+}
+
+.tool-icon {
+    font-size: 2.5rem;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.tool-info h4 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 600;
+}
+
+.tool-tags {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.tag {
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.tag.free {
+    background: #d4edda;
+    color: #155724;
+}
+
+.tag.paid {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.tag.freemium {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.tag.beginner {
+    background: #e7f3ff;
+    color: #0066cc;
+}
+
+.tag.intermediate {
+    background: #f0f8ff;
+    color: #007acc;
+}
+
+.tag.professional {
+    background: #fff8e1;
+    color: #f57c00;
+}
+
+.tag.expert {
+    background: #fce4ec;
+    color: #c2185b;
+}
+
+.tag.all {
+    background: #f3e5f5;
+    color: #7b1fa2;
+}
+
+.tool-description {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.tool-features ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tool-features li {
+    padding: 0.5rem 0;
+    color: #555;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.tool-features li:before {
+    content: "✓";
+    color: #28a745;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.tool-link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.75rem 1.5rem;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.tool-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+/* 学习建议样式 */
+.learning-advice {
+    padding: 80px 0;
+    background: white;
+}
+
+.advice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.advice-card {
+    background: #f8f9fa;
+    padding: 2rem;
+    border-radius: 12px;
+    border-left: 4px solid #667eea;
+}
+
+.advice-card h4 {
+    color: #333;
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.advice-card ul {
+    padding-left: 1rem;
+}
+
+.advice-card li {
+    margin-bottom: 0.5rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* 响应式设计 - 免费工具页面 */
+@media (max-width: 768px) {
+    .free-tools-hero .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .tool-stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .categories-grid,
+    .tools-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .tool-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .tool-icon {
+        margin-right: 0;
+        margin-bottom: 1rem;
+    }
+
+    .advice-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .free-tools-hero {
+        padding: 60px 0 40px;
+    }
+
+    .free-tools-hero .hero-title {
+        font-size: 1.8rem;
+    }
+
+    .free-tools-hero .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .tool-stats .stat-number {
+        font-size: 2rem;
+    }
+
+    .category-card,
+    .tool-card {
+        padding: 1.5rem;
+    }
+
+    .tool-info h4 {
+        font-size: 1.1rem;
+    }
+
+    /* 工具导航栏移动端样式 */
+    .tools-nav-links {
+        gap: 1rem;
+    }
+
+    .nav-link {
+        font-size: 0.85rem;
+        padding: 0.4rem 0.8rem;
+    }
+}
+
+/* ===================
    免费课程页面样式
    =================== */
 
