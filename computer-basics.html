@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>模块1: 电脑使用基础 - VibeCoding免费课程</title>
+    <meta name="description" content="学习计算机基础操作，从操作系统到文件管理，掌握编程学习前的必要技能。">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <a href="index.html">
+                    <h1>VibeCoding</h1>
+                </a>
+            </div>
+            <div class="nav-links">
+                <a href="free-course.html">免费课程</a>
+                <a href="index.html#about">付费课程</a>
+                <a href="index.html#author">导师介绍</a>
+                <a href="index.html#contact">联系我们</a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="mobile-nav-overlay"></div>
+    </header>
+
+    <!-- 模块标题 -->
+    <section class="module-hero">
+        <div class="container">
+            <div class="module-breadcrumb">
+                <a href="free-course.html">免费课程</a> > 模块1: 电脑使用基础
+            </div>
+            <h1 class="module-title">
+                <span class="module-icon">🖥️</span>
+                模块1: 电脑使用基础
+            </h1>
+            <p class="module-description">
+                掌握计算机的基本操作和文件管理，为编程学习打下坚实的基础。
+                本模块将带你了解操作系统的核心概念和日常操作技能。
+            </p>
+            <div class="module-meta-info">
+                <div class="meta-item">
+                    <span class="meta-label">预计学习时间:</span>
+                    <span class="meta-value">2小时</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">难度等级:</span>
+                    <span class="meta-value difficulty-beginner">入门</span>
+                </div>
+                <div class="meta-item">
+                    <span class="meta-label">先修知识:</span>
+                    <span class="meta-value">无</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程内容 -->
+    <section class="course-content">
+        <div class="container">
+            <div class="content-grid">
+                <!-- 左侧目录 -->
+                <div class="content-sidebar">
+                    <div class="sidebar-sticky">
+                        <h3>课程目录</h3>
+                        <nav class="lesson-nav">
+                            <a href="#lesson-1" class="lesson-link active">1.1 操作系统简介</a>
+                            <a href="#lesson-2" class="lesson-link">1.2 文件和文件夹管理</a>
+                            <a href="#lesson-3" class="lesson-link">1.3 命令行终端基础</a>
+                            <a href="#lesson-4" class="lesson-link">1.4 系统设置和配置</a>
+                            <a href="#practice" class="lesson-link">1.5 实践练习</a>
+                        </nav>
+                        <div class="progress-section">
+                            <h4>学习进度</h4>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 0%"></div>
+                            </div>
+                            <p class="progress-text">0 / 5 课时完成</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 右侧内容 -->
+                <div class="content-main">
+                    <!-- 课时1 -->
+                    <div id="lesson-1" class="lesson-section">
+                        <h2>1.1 操作系统简介</h2>
+                        <div class="lesson-content">
+                            <h3>什么是操作系统？</h3>
+                            <p>操作系统（Operating System）是管理计算机硬件和软件资源的系统软件。它是计算机系统的核心，为应用程序提供运行环境。</p>
+
+                            <h4>主流操作系统</h4>
+                            <div class="os-grid">
+                                <div class="os-item">
+                                    <div class="os-icon">🪟</div>
+                                    <h5>Windows</h5>
+                                    <p>微软开发的图形化操作系统，最常用</p>
+                                </div>
+                                <div class="os-item">
+                                    <div class="os-icon">🍎</div>
+                                    <h5>macOS</h5>
+                                    <p>苹果电脑的操作系统，注重用户体验</p>
+                                </div>
+                                <div class="os-item">
+                                    <div class="os-icon">🐧</div>
+                                    <h5>Linux</h5>
+                                    <p>开源操作系统，服务器和开发环境常用</p>
+                                </div>
+                            </div>
+
+                            <h4>操作系统的主要功能</h4>
+                            <ul>
+                                <li><strong>进程管理：</strong>管理程序的运行</li>
+                                <li><strong>内存管理：</strong>分配和回收内存</li>
+                                <li><strong>文件系统：</strong>组织和管理文件</li>
+                                <li><strong>设备管理：</strong>控制硬件设备</li>
+                                <li><strong>用户界面：</strong>提供人机交互</li>
+                            </ul>
+
+                            <div class="knowledge-point">
+                                <h5>💡 知识点</h5>
+                                <p>作为开发者，我们主要使用命令行界面（CLI）来操作计算机。图形界面虽然直观，但命令行更高效且可自动化。</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时2 -->
+                    <div id="lesson-2" class="lesson-section">
+                        <h2>1.2 文件和文件夹管理</h2>
+                        <div class="lesson-content">
+                            <h3>文件系统结构</h3>
+                            <p>文件系统是操作系统组织和管理文件的方式。理解文件系统的层次结构对于编程至关重要。</p>
+
+                            <h4>基本概念</h4>
+                            <ul>
+                                <li><strong>文件：</strong>存储数据的命名单位</li>
+                                <li><strong>文件夹/目录：</strong>组织文件的容器</li>
+                                <li><strong>路径：</strong>文件或文件夹的位置标识</li>
+                                <li><strong>扩展名：</strong>标识文件类型的后缀</li>
+                            </ul>
+
+                            <h4>路径类型</h4>
+                            <div class="path-examples">
+                                <div class="path-example">
+                                    <h5>绝对路径</h5>
+                                    <code>Windows: C:\Users\username\Desktop\file.txt</code>
+                                    <code>macOS/Linux: /Users/username/Desktop/file.txt</code>
+                                    <p>从根目录开始的完整路径</p>
+                                </div>
+                                <div class="path-example">
+                                    <h5>相对路径</h5>
+                                    <code>./file.txt</code>
+                                    <code>../folder/file.txt</code>
+                                    <p>相对于当前目录的路径</p>
+                                </div>
+                            </div>
+
+                            <h4>常用文件操作</h4>
+                            <div class="file-operations">
+                                <div class="operation">
+                                    <strong>创建：</strong>新建文件或文件夹
+                                </div>
+                                <div class="operation">
+                                    <strong>复制：</strong>复制文件到其他位置
+                                </div>
+                                <div class="operation">
+                                    <strong>移动：</strong>移动文件到其他位置
+                                </div>
+                                <div class="operation">
+                                    <strong>删除：</strong>删除不需要的文件
+                                </div>
+                                <div class="operation">
+                                    <strong>重命名：</strong>修改文件或文件夹名称
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时3 -->
+                    <div id="lesson-3" class="lesson-section">
+                        <h2>1.3 命令行终端基础</h2>
+                        <div class="lesson-content">
+                            <h3>什么是命令行？</h3>
+                            <p>命令行界面（CLI）是基于文本的计算机操作方式。通过输入命令来执行各种操作，比图形界面更高效。</p>
+
+                            <h4>打开终端的方法</h4>
+                            <div class="terminal-guide">
+                                <div class="os-terminal">
+                                    <h5>Windows</h5>
+                                    <ul>
+                                        <li>Win + R，输入 cmd</li>
+                                        <li>Win + R，输入 powershell</li>
+                                        <li>搜索 "命令提示符"</li>
+                                    </ul>
+                                </div>
+                                <div class="os-terminal">
+                                    <h5>macOS</h5>
+                                    <ul>
+                                        <li>Spotlight 搜索 "Terminal"</li>
+                                        <li>Applications > Utilities > Terminal</li>
+                                        <li>Cmd + Space，输入 Terminal</li>
+                                    </ul>
+                                </div>
+                                <div class="os-terminal">
+                                    <h5>Linux</h5>
+                                    <ul>
+                                        <li>Ctrl + Alt + T</li>
+                                        <li>搜索 "Terminal"</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <h4>基本命令</h4>
+                            <div class="commands-table">
+                                <div class="command-row">
+                                    <code>pwd</code>
+                                    <span>显示当前目录路径</span>
+                                </div>
+                                <div class="command-row">
+                                    <code>ls</code>
+                                    <span>列出目录内容</span>
+                                </div>
+                                <div class="command-row">
+                                    <code>cd</code>
+                                    <span>切换目录</span>
+                                </div>
+                                <div class="command-row">
+                                    <code>mkdir</code>
+                                    <span>创建目录</span>
+                                </div>
+                                <div class="command-row">
+                                    <code>touch</code>
+                                    <span>创建文件</span>
+                                </div>
+                                <div class="command-row">
+                                    <code>cp</code>
+                                    <span>复制文件</span>
+                                </div>
+                                <div class="command-row">
+                                    <code>mv</code>
+                                    <span>移动/重命名文件</span>
+                                </div>
+                                <div class="command-row">
+                                    <code>rm</code>
+                                    <span>删除文件</span>
+                                </div>
+                                <div class="command-row">
+                                    <code>clear</code>
+                                    <span>清屏</span>
+                                </div>
+                            </div>
+
+                            <div class="terminal-demo">
+                                <h5>命令示例</h5>
+                                <div class="code-block">
+                                    <pre><code># 查看当前目录
+pwd
+
+# 列出文件
+ls -la
+
+# 创建文件夹
+mkdir my-project
+
+# 进入文件夹
+cd my-project
+
+# 创建文件
+touch index.html
+
+# 返回上级目录
+cd ..</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 课时4 -->
+                    <div id="lesson-4" class="lesson-section">
+                        <h2>1.4 系统设置和配置</h2>
+                        <div class="lesson-content">
+                            <h3>开发环境准备</h3>
+                            <p>在开始编程学习前，需要对系统进行一些基础配置，确保开发环境正常运行。</p>
+
+                            <h4>显示文件扩展名</h4>
+                            <div class="setting-guide">
+                                <h5>Windows</h5>
+                                <ol>
+                                    <li>打开文件资源管理器</li>
+                                    <li>点击"查看"选项卡</li>
+                                    <li>勾选"文件扩展名"</li>
+                                </ol>
+                            </div>
+
+                            <div class="setting-guide">
+                                <h5>macOS</h5>
+                                <ol>
+                                    <li>打开访达</li>
+                                    <li>Cmd + Shift + . 显示隐藏文件</li>
+                                    <li>偏好设置 > 高级 > 显示所有文件扩展名</li>
+                                </ol>
+                            </div>
+
+                            <h4>环境变量设置</h4>
+                            <p>环境变量是操作系统中的全局变量，用于存储系统和应用程序的配置信息。</p>
+
+                            <div class="env-vars">
+                                <h5>常用环境变量</h5>
+                                <ul>
+                                    <li><code>PATH</code> - 可执行文件搜索路径</li>
+                                    <li><code>HOME</code> - 用户主目录</li>
+                                    <li><code>USER</code> - 当前用户名</li>
+                                    <li><code>TEMP</code> - 临时文件目录</li>
+                                </ul>
+                            </div>
+
+                            <h4>权限管理</h4>
+                            <p>了解文件和文件夹的权限设置，对于开发和部署很重要。</p>
+
+                            <div class="permissions">
+                                <h5>文件权限类型</h5>
+                                <ul>
+                                    <li><strong>读取 (r)：</strong>查看文件内容</li>
+                                    <li><strong>写入 (w)：</strong>修改文件内容</li>
+                                    <li><strong>执行 (x)：</strong>运行文件</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 实践练习 -->
+                    <div id="practice" class="lesson-section">
+                        <h2>1.5 实践练习</h2>
+                        <div class="lesson-content">
+                            <h3>动手练习任务</h3>
+                            <p>通过以下实践任务，巩固所学知识。</p>
+
+                            <div class="practice-tasks">
+                                <div class="task-item">
+                                    <h4>任务1: 文件系统探索</h4>
+                                    <ul>
+                                        <li>打开文件资源管理器/访达</li>
+                                        <li>查看你的用户主目录结构</li>
+                                        <li>创建一个名为"programming"的文件夹</li>
+                                        <li>在文件夹中创建几个不同类型的文件</li>
+                                    </ul>
+                                </div>
+
+                                <div class="task-item">
+                                    <h4>任务2: 命令行练习</h4>
+                                    <ul>
+                                        <li>打开终端/命令提示符</li>
+                                        <li>查看当前目录 (pwd)</li>
+                                        <li>列出目录内容 (ls/dir)</li>
+                                        <li>创建项目文件夹 (mkdir)</li>
+                                        <li>在文件夹中创建文件 (touch/copy con)</li>
+                                    </ul>
+                                </div>
+
+                                <div class="task-item">
+                                    <h4>任务3: 系统配置</h4>
+                                    <ul>
+                                        <li>设置显示文件扩展名</li>
+                                        <li>查看系统环境变量</li>
+                                        <li>了解文件权限设置</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="learning-tips">
+                                <h4>💡 学习提示</h4>
+                                <ul>
+                                    <li>多使用命令行，不要总是依赖图形界面</li>
+                                    <li>养成良好的文件组织习惯</li>
+                                    <li>定期备份重要文件</li>
+                                    <li>了解不同操作系统的差异</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 导航按钮 -->
+    <section class="lesson-navigation">
+        <div class="container">
+            <div class="nav-buttons">
+                <a href="free-course.html" class="btn btn-secondary">
+                    ← 返回课程列表
+                </a>
+                <a href="environment-setup.html" class="btn btn-primary">
+                    下一模块: 环境搭建 →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 VibeCoding. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // 简单的学习进度跟踪
+        document.addEventListener('DOMContentLoaded', function() {
+            const lessonLinks = document.querySelectorAll('.lesson-link');
+            const progressFill = document.querySelector('.progress-fill');
+            const progressText = document.querySelector('.progress-text');
+
+            lessonLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        targetElement.scrollIntoView({ behavior: 'smooth' });
+                    }
+
+                    // 更新活动状态
+                    lessonLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+            // 简单的滚动监听来模拟进度
+            window.addEventListener('scroll', function() {
+                const sections = document.querySelectorAll('.lesson-section');
+                const scrollTop = window.pageYOffset;
+                const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const scrollPercent = (scrollTop / docHeight) * 100;
+
+                progressFill.style.width = Math.min(scrollPercent, 100) + '%';
+                progressText.textContent = Math.floor(scrollPercent / 20) + ' / 5 课时完成';
+            });
+        });
+    </script>
+</body>
+</html>
