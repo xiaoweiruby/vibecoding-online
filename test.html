@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>测试页面</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f0f0f0;
+        }
+        .test {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <div class="test">
+        <h1>测试页面</h1>
+        <p>如果这个页面能正常显示，说明基本HTML/CSS工作正常。</p>
+        <p>如果有JavaScript错误，会在控制台显示。</p>
+    </div>
+
+    <script>
+        console.log('JavaScript is working!');
+        try {
+            // 测试基本功能
+            document.addEventListener('DOMContentLoaded', function() {
+                console.log('DOM loaded successfully');
+            });
+        } catch(e) {
+            console.error('JavaScript error:', e);
+        }
+    </script>
+</body>
+</html>
